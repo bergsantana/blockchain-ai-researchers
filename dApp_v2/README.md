@@ -160,8 +160,3 @@ Suba o repositório no GitHub → Vercel → *Add New Project* → importe o rep
 - Fluxo do frontend (`index.html` + `app.js` + `contrato.js` reais) em jsdom, com um `window.ethereum` simulado ligado ao nó local: conexão, rede errada/troca, leitura, envio com ETH, erro customizado traduzido, rejeição do usuário, troca de conta, painel do dono, eventos e verificador de hash.
 - **Não** foi testado: deploy real na Sepolia, MetaMask real e Vercel (dependem da sua carteira/conta). Faça o roteiro da seção 8 após o deploy.
 
-## 11. Declaração de uso de IA
-
-Código (contrato, frontend, script) e este README foram gerados com auxílio do Claude Code (Anthropic) a
-partir do `guia.docx` e do `dApp_v1`; a equipe deve revisar,
-estudar e ser capaz de explicar cada parte na arguição. Dependência de terceiros: apenas a Web3.js v4 (CDN).
