@@ -7,8 +7,8 @@
 //      > Block). É de onde começamos a ler eventos.
 // Se alterar o contrato, recompile e substitua a ABI (Remix > Solidity Compiler > ABI).
 // ============================================================
-const CONTRACT_ADDRESS = "0xe8679e300b17c6d03708f964aa68681c8c69a22e"; // TODO: endereço do deploy
-const BLOCO_DEPLOY = 12245999; // TODO: bloco do deploy
+const CONTRACT_ADDRESS = "0x32b670e7c0b874a3887d9b8a59bffdf9b9029f39"; // TODO: endereço do deploy
+const BLOCO_DEPLOY = 12246222; // TODO: bloco do deploy
 
 const ABI = [
   {
